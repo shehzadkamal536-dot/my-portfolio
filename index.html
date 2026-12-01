@@ -1,0 +1,248 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #0b1120;
+            color: white;
+        }
+
+        /* Navbar */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 8%;
+            background: #111827;
+        }
+
+        nav h2 {
+            color: #38bdf8;
+            font-size: 27px;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+        }
+
+        nav ul li a:hover {
+            color: #38bdf8;
+        }
+
+        /* Home Section */
+        .home {
+            min-height: 85vh;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 50px 10%;
+            gap: 40px;
+        }
+
+        .content {
+            max-width: 550px;
+        }
+
+        .content h3 {
+            color: #38bdf8;
+            font-size: 25px;
+            margin-bottom: 15px;
+        }
+
+        .content h1 {
+            font-size: 50px;
+            margin-bottom: 15px;
+        }
+
+        .content h2 {
+            font-size: 27px;
+            margin-bottom: 20px;
+        }
+
+        .content p {
+            color: #cbd5e1;
+            font-size: 17px;
+            line-height: 1.7;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #38bdf8;
+            color: #0b1120;
+            padding: 12px 28px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background: white;
+        }
+
+        /* Profile Picture */
+        .profile {
+            width: 330px;
+            height: 330px;
+            border-radius: 50%;
+            border: 5px solid #38bdf8;
+            object-fit: cover;
+            box-shadow: 0 0 30px #38bdf8;
+        }
+
+        /* About Section */
+        .about {
+            text-align: center;
+            padding: 70px 10%;
+            background: #111827;
+        }
+
+        .about h1 {
+            color: #38bdf8;
+            font-size: 35px;
+            margin-bottom: 20px;
+        }
+
+        .about p {
+            color: #cbd5e1;
+            line-height: 1.8;
+            max-width: 700px;
+            margin: auto;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #94a3b8;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            nav {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav ul {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 15px;
+            }
+
+            .home {
+                flex-direction: column-reverse;
+                text-align: center;
+                padding: 50px 5%;
+            }
+
+            .content h1 {
+                font-size: 35px;
+            }
+
+            .profile {
+                width: 230px;
+                height: 230px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <h2>MyPortfolio.</h2>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Home Section -->
+    <section class="home" id="home">
+
+        <div class="content">
+            <h3>Hello, I'm</h3>
+
+            <h1>Shehzad Kamal</h1>
+
+            <h2>Python Developer</h2>
+
+            <p>
+                I am a beginner programmer and web developer.
+                I love learning new technologies and creating
+                modern websites and Python projects.
+            </p>
+
+            <a href="#about" class="btn">About Me</a>
+        </div>
+
+        <img src="c:\Users\USER\Documents\Shehzad-portfolio\profile.jpg\WhatsApp Image 2026-11-29 at 2.03.15 PM.jpeg"
+             alt="My Profile Picture"
+             class="profile">
+
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+
+        <h1>About Me</h1>
+
+        <p>
+            My name is Shehzad Kamal.
+            I am learning Python, HTML and CSS.
+            My goal is to become a professional
+            Software Developer and AI Engineer.
+        </p>
+
+    </section>
+
+    <!-- Skills Section -->
+    <section class="about" id="skills">
+
+        <h1>My Skills</h1>
+
+        <p>
+            Python | HTML | CSS | NumPy | Programming
+        </p>
+
+    </section>
+
+    <!-- Contact Section -->
+    <section class="about" id="contact">
+
+        <h1>Contact Me</h1>
+
+        <p>Email: your-email@example.com</p>
+
+    </section>
+
+    <footer>
+        <p>© 2026 Shehzad Kamal. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
